@@ -1,0 +1,22 @@
+{
+  "ibuprofen": [
+    "Ask a clinician before use if you have kidney disease, stomach ulcers, blood thinners, uncontrolled blood pressure, or heart disease.",
+    "Avoid combining multiple NSAIDs unless a clinician specifically recommends it."
+  ],
+  "aspirin": [
+    "Ask about bleeding risk, blood thinners, ulcers, allergy, and whether aspirin is appropriate for your age and condition.",
+    "Do not give aspirin to children or teenagers with viral illness unless directed by a clinician."
+  ],
+  "metformin": [
+    "Discuss kidney function monitoring and when to pause during severe dehydration, vomiting, or before contrast imaging if instructed.",
+    "Report severe weakness, unusual muscle pain, or breathing difficulty promptly."
+  ],
+  "albuterol": [
+    "Frequent rescue inhaler use can mean asthma is not well controlled and should be reviewed.",
+    "Seek urgent care if breathing symptoms do not improve after prescribed rescue use."
+  ],
+  "warfarin": [
+    "Requires INR monitoring and careful review of diet, antibiotics, supplements, and bleeding symptoms.",
+    "Seek urgent care for severe bleeding, black stools, head injury, or sudden severe headache."
+  ]
+}

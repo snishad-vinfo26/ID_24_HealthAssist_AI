@@ -1,0 +1,62 @@
+[
+  {
+    "id": "diabetes-symptoms",
+    "title": "Diabetes Warning Signs and Appointment Preparation",
+    "category": "chronic-care",
+    "content": "Common diabetes warning signs can include increased thirst, frequent urination, fatigue, blurry vision, slow-healing wounds, unexplained weight change, and recurrent infections. Patients should prepare notes on symptom duration, family history, diet changes, current medications, home glucose readings if available, and questions about A1C testing, lifestyle changes, and follow-up monitoring."
+  },
+  {
+    "id": "hypertension-basics",
+    "title": "High Blood Pressure Care Basics",
+    "category": "chronic-care",
+    "content": "High blood pressure often has no symptoms. Patients should track home blood pressure readings, salt intake, exercise patterns, stress, sleep, alcohol use, and medications. Severe headache, chest pain, shortness of breath, confusion, or weakness with very high readings can require urgent evaluation."
+  },
+  {
+    "id": "asthma-action",
+    "title": "Asthma Visit Preparation and Warning Signs",
+    "category": "respiratory",
+    "content": "Asthma care planning includes identifying triggers, rescue inhaler frequency, nighttime symptoms, activity limits, and prior hospital visits. Difficulty breathing, blue lips, inability to speak in full sentences, or symptoms not improving after rescue medication can require emergency care."
+  },
+  {
+    "id": "dehydration-fever",
+    "title": "Fever, Vomiting, and Dehydration Guidance",
+    "category": "acute-care",
+    "content": "Fever with vomiting or diarrhea can increase dehydration risk. Warning signs include dizziness, very dry mouth, reduced urination, confusion, severe weakness, or inability to keep fluids down. Patients can discuss oral rehydration, fever duration, exposure history, and whether testing or urgent care is needed."
+  },
+  {
+    "id": "chest-pain",
+    "title": "Chest Pain Emergency Red Flags",
+    "category": "emergency",
+    "content": "Chest pain with sweating, shortness of breath, nausea, fainting, pain spreading to the arm or jaw, or a history of heart disease should be treated as an emergency. Calling emergency services is safer than driving when heart attack symptoms are possible."
+  },
+  {
+    "id": "mental-health-crisis",
+    "title": "Mental Health Crisis Safety",
+    "category": "mental-health",
+    "content": "Thoughts of self-harm or suicide require immediate support. A person should contact emergency services, a crisis line, or a trusted nearby person. Remove access to immediate means of harm when possible and avoid staying alone during an active crisis."
+  },
+  {
+    "id": "medication-safety",
+    "title": "Medication Safety Questions for Clinicians",
+    "category": "medication",
+    "content": "Patients should tell clinicians about prescription medicines, over-the-counter medicines, supplements, allergies, pregnancy status, kidney disease, liver disease, and prior side effects. Medication questions should include dose, timing, interactions, missed doses, warning symptoms, and when to stop or seek care."
+  },
+  {
+    "id": "clinic-handoff",
+    "title": "Effective Clinic Handoff Summary",
+    "category": "workflow",
+    "content": "A useful clinic handoff includes chief concern, symptom onset, duration, severity, associated symptoms, medical history, current medications, allergies, recent travel or exposure, home measurements, and specific patient questions. Concise summaries can reduce intake time and improve visit quality."
+  },
+  {
+    "id": "skin-image-intake",
+    "title": "Skin Photo Intake and Red Flags",
+    "category": "vision-intake",
+    "content": "Photo-based skin review should be treated as supportive intake rather than diagnosis. Patients should describe itch, pain, fever, drainage, spreading redness, warmth, injury, new medications, allergies, immune suppression, and how quickly the area changed. Rapid spreading redness, severe pain, fever, facial swelling, eye involvement, black or purple skin changes, or signs of infection require urgent in-person evaluation."
+  },
+  {
+    "id": "voice-visit-prep",
+    "title": "Voice Symptom Intake for Telehealth",
+    "category": "voice-intake",
+    "content": "Voice intake can help capture the patient's own words before a visit. Useful prompts include the main concern, when symptoms started, what changed, severity, triggers, home measurements, current medicines, allergies, and what the patient is most worried about. Transcripts should be reviewed for errors before being used in a clinician handoff."
+  }
+]
